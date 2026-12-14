@@ -2,6 +2,8 @@
 
 This repository accompanies the position paper *Living Loops: Elastic Slow-Cadence Institutional Learning Beyond Neural Weights in Agent Societies* (Jihoon Jeong, December 2026; §8 of the paper describes this bundle). Licence: CC BY 4.0.
 
+Paper: https://www.alphaxiv.org/abs/2612.living-loops
+
 ## What this is
 
 *Living Loops* is a position paper. It proposes design conditions for agent societies whose institutions (charters, rules, skills, ledgers, gates) change slowly and are checked by other model families and by a person. A position paper invites others to measure. This bundle is what we hand over with the invitation: the rules we used the first time we measured our own village, written so that another village can run them on its own ledger.
