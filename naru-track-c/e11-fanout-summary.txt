@@ -1,0 +1,13 @@
+landing_recut rows 677 conflict rows 319 distinct cards 179
+first 2026-11-15T19:09:41 last 2026-12-12T13:18:08
+cards without parsed file 2
+26 research/village-founding/reveille.py
+10 tools/robustness_week.py
+9 village/clips/CANDIDATES.yaml
+8 ludex/village/operations_status_village.py
+7 village/registry/tribes/CALL_VOCABULARY.yaml
+6 research/village-founding/acceptance_gate.py
+6 research/village-founding/order_use_followup.py
+6 research/village-founding/sprint_authoring.py
+E11 share (cards touching top file / conflict cards): 26 / 179 = 14.5 %
+per row: ('research/village-founding/reveille.py', 40) 319 12.5
